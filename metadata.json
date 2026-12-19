@@ -1,0 +1,6 @@
+{
+  "name": "CorteLab",
+  "description": "Estúdio de análise de reuniões longas que identifica os melhores destaques e transforma em Reels prontos para captação e postagens no Instagram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
